@@ -42,19 +42,19 @@
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_nodejs.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_react.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_nextjs.svg" width="55" />
+  <br>
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_redux.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_tailwind.svg" width="55" />
-  <br>
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_mui.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_storybook.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_express.svg" width="55" />
+  <br>
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_java.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_springboot.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_postgre.svg" width="55" />
-    <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_mysql.svg" width="55" />
-  <br>
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_playwright.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_jest.svg" width="55" />
+  <br>
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_tl.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_claude.svg" width="55" />
     <img src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/icons/ic_docker.svg" width="55" />
