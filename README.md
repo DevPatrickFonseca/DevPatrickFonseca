@@ -9,14 +9,16 @@
 <div align="center">
 <a href="https://github.com/DevPatrickFonseca/DevPatrickFonseca"><img height="180px" align="right" src="https://github.com/DevPatrickFonseca/DevPatrickFonseca/blob/main/src/images/pc_cod_patrickfonseca.gif"/></a>
 
-  <div align="left" style="display: inline_block">
+  <div align="left">
     Full Stack Developer focused on building scalable web applications end-to-end, working with <b>TypeScript, React.js, Next.js, Node.js, and BFF architectures</b>. With a degree in Business Administration, I combine clean engineering practices (Clean Architecture, SOLID, automated testing) with a strong product and business mindset.
-<br> <br>
+    <br><br>
+    <ul>
       <li>🔭 Currently building web interfaces and BFF services with TypeScript, React & Node.js</li>
       <li>🤖 Exploring AI-assisted development workflows (Claude Code) & E2E testing with Playwright</li>
       <li>🌱 Improving my English skills</li>
       <li>💻 Passionate about technology and motorcycles</li>
       <li>📧 Reach me at <a href="mailto:patrickafonseca@gmail.com">patrickafonseca@gmail.com</a></li>
+    </ul>
   </div>
 </div>
 
